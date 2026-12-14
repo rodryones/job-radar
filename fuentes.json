@@ -88,6 +88,7 @@
   ],
   "getonbrd": [
     "react",
+    "frontend",
     "node",
     "typescript",
     "full stack",
@@ -109,12 +110,16 @@
     "typescript",
     "react",
     "node",
+    "frontend",
+    "next.js",
     "full stack",
     "automation"
   ],
   "remoteok": [
     "react",
     "node",
+    "frontend",
+    "next.js",
     "typescript",
     "full stack"
   ]
